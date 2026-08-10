@@ -1,0 +1,13 @@
+# No external packages required.
+#
+# This project uses only Python standard library modules:
+#   - tkinter  (GUI)
+#   - sqlite3  (database)
+#   - re       (regular expressions for validation)
+#   - os       (file path utilities)
+#
+# Prerequisites:
+#   Python 3.8 or higher
+#
+# To run:
+#   python main.py
